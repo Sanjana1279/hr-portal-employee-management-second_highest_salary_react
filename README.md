@@ -49,9 +49,4 @@ A simple **React** application to manage employee registration and track salary 
 
 
 
----
-
-If you want, I can also **write a short, catchy description for GitHub’s repo “About” section** so it looks professional and inviting at a glance.
-
-Do you want me to do that too?
 
