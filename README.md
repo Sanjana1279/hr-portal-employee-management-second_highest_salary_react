@@ -1,7 +1,3 @@
-Got it! I can help you create a **README.md** and project description for your Employee Management System React app. Here’s a clean, professional version you can use for GitHub:
-
----
-
 # Employee Management System (HR Portal)
 
 A simple **React** application to manage employee registration and track salary statistics. Built as a demo HR portal, this app allows you to register candidates, view their details, and see the second-highest expected salary. All data is stored locally in the browser (`localStorage`).
@@ -23,7 +19,6 @@ A simple **React** application to manage employee registration and track salary 
 
 <img width="1440" height="799" alt="image" src="https://github.com/user-attachments/assets/885100f6-e8ac-409f-9da8-79ad84625b69" />
 
-
 ---
 
 ## **Technologies Used**
@@ -32,31 +27,6 @@ A simple **React** application to manage employee registration and track salary 
 * **CSS** (Responsive grid, cards, and custom styling)
 * **localStorage** (Persistent browser storage for employees)
 * **JavaScript** (Helper function to calculate second-highest salary)
-
----
-
-## **Getting Started**
-
-### **1. Clone the repository**
-
-```bash
-git clone https://github.com/yourusername/employee-management-app.git
-cd employee-management-app
-```
-
-### **2. Install dependencies**
-
-```bash
-npm install
-```
-
-### **3. Start the development server**
-
-```bash
-npm start
-```
-
-The app should open in your browser at `http://localhost:3000`.
 
 ---
 
@@ -69,21 +39,6 @@ The app should open in your browser at `http://localhost:3000`.
 
 ---
 
-## **Project Structure**
-
-```
-src/
- ├─ components/
- │   ├─ EmployeeList.jsx
- │   └─ RegistrationForm.jsx
- ├─ utils/
- │   └─ salaryUtils.js
- ├─ App.jsx
- ├─ App.css
- └─ index.jsx
-```
-
----
 
 ## **Notes**
 
@@ -92,9 +47,7 @@ src/
 
 ---
 
-## **License**
 
-This project is open-source under the [MIT License](LICENSE).
 
 ---
 
